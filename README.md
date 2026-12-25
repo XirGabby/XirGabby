@@ -14,9 +14,9 @@ why it matters, and how to fix it.
 
 ## Best work
 
-1. **[Vuln Bank penetration test](https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-2-ethical-hacking)**
+1. **[Vuln Bank penetration test](https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-5-ethical-hacking)**
    — team test, 53 findings; my frontend surface and report evidence.
-2. **[SOC sprint + email-threat investigation](https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-1-soc)**
+2. **[Security Operations (SOC) sprint + email-threat investigation](https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-6-security-operations)**
    — alert triage, suspicious sign-ins, phishing analysis, incident write-up.
 3. **[email-analysis-bot](https://github.com/XirGabby/email-analysis-bot)**
    — Python CLI that flags a suspicious `.eml` before anyone clicks.
